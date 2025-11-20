@@ -1,0 +1,48 @@
+# === Rahasia & Konfigurasi Lokal ===
+.env
+.env.backup
+.env.production
+/auth.json
+/storage/*.key
+
+# === Dependensi (WAJIB) ===
+/node_modules
+/vendor
+
+# === Aset Frontend (WAJIB) ===
+/public/build
+/public/hot
+
+# === Laravel Storage (PENTING) ===
+# Ini adalah symlink yang dibuat oleh `php artisan storage:link`
+/public/storage
+
+# Folder cache, session, view, dan log Laravel
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*.log
+/storage/pail/*
+!/storage/pail/.gitignore
+!/storage/framework/.gitignore
+!/storage/logs/.gitignore
+
+# === Logs ===
+*.log
+
+# === File Editor & OS (Dari daftar Anda) ===
+.DS_Store
+Thumbs.db
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+
+# === Lain-lain (Dari daftar Anda) ===
+Homestead.json
+Homestead.yaml
